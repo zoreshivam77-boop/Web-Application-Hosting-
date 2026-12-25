@@ -150,14 +150,14 @@ The application was successfully accessed through the same Application Load Bala
 
 ### First EC2 Instance
 
-![First EC2 Response](screenshots/ec2-response-1.webp)
+![First EC2 Response](screenshots/ec21.png)
 
 - Private IP: `172.31.87.70`
 - Hostname: `ip-172-31-87-70.ec2.internal`
 
 ### Second EC2 Instance
 
-![Second EC2 Response](screenshots/ec2-response-2.webp)
+![Second EC2 Response](screenshots/ec22.png)
 
 - Private IP: `172.31.71.10`
 - Hostname: `ip-172-31-71-10.ec2.internal`
